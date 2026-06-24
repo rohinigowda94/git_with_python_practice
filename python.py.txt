@@ -21,3 +21,10 @@ print(res)
 
 
 
+def palind(x):
+  if x== x[::-1]:
+    return("palindrome")
+  else:
+    return("not palindrome")
+
+palind('monday')
